@@ -105,6 +105,14 @@ h1, h2, h3, h4, h5, h6, .app-title, .card-title, .section-title {
 #controls.site-selected {
   overflow-y: auto;
 }
+/* On shorter viewports there isn't enough room for everything even with no
+   site selected — allow scrolling there too rather than letting the chart
+   spill out of the box. On tall/large monitors this never kicks in. */
+@media (max-height: 900px) {
+  #controls {
+    overflow-y: auto;
+  }
+}
 #controls .field-group {
   display: flex;
   flex-direction: column;
