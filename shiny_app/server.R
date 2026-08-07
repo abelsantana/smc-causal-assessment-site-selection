@@ -8,6 +8,12 @@ function(input, output, session) {
     server = TRUE
   )
 
+  # ---- Full dataset download --------------------------------------------------
+  output$download_data <- downloadHandler(
+    filename = function() paste0("smc_causal_assessment_data_", Sys.Date(), ".csv"),
+    content = function(file) write_csv(site_dat, file)
+  )
+
   # ---- Reactive data --------------------------------------------------------
   filtered_dat <- reactive({
     site_dat %>%

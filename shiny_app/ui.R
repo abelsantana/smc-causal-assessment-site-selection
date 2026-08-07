@@ -21,7 +21,8 @@ fluidPage(
   div(
     class = "app-header full-bleed",
     img(src = "sccwrp-logo.png", alt = "SCCWRP logo"),
-    h1(class = "app-title", "SMC Causal Assessment Site Selection")
+    h1(class = "app-title", "SMC Causal Assessment Site Selection"),
+    downloadButton("download_data", "Download full dataset", class = "download-data-btn", icon = NULL)
   ),
 
   div(
@@ -88,7 +89,7 @@ fluidPage(
       div(
         class = "field-group",
         div(class = "section-title", "Distribution of selected layer"),
-        plotOutput("dist_plot", height = 220)
+        plotOutput("dist_plot", height = 190)
       )
     ),
     absolutePanel(

@@ -17,7 +17,7 @@ brand <- list(
 )
 
 # ---- Load site data -------------------------------------------------------
-site_dat <- read_csv("../Data/temp_rsca_df3.csv", show_col_types = FALSE) %>%
+site_dat <- read_csv("data/temp_rsca_df3.csv", show_col_types = FALSE) %>%
   mutate(
     sampledate = as.Date(sampledate),
     chan_class = ifelse(is.na(chan_class), "Unknown", chan_class),
@@ -59,7 +59,7 @@ csci_choices <- sort(unique(site_dat$csci_pf))
 
 chan_class_display <- c(
   HB      = "Hard Bottom",
-  NAT     = "Natural Bottom",
+  NAT     = "Natural (unmodified)",
   SB0     = "Soft Bottom 0",
   SB1     = "Soft Bottom 1",
   SB2     = "Soft Bottom 2",

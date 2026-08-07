@@ -62,6 +62,27 @@ h1, h2, h3, h4, h5, h6, .app-title, .card-title, .section-title {
   letter-spacing: 0.02em;
   white-space: nowrap;
 }
+.download-data-btn {
+  margin-left: auto;
+  margin-right: 44px;
+  flex: none;
+  background: var(--zest);
+  color: var(--blue);
+  font-family: 'Andika', sans-serif;
+  font-weight: 400;
+  font-size: 1.25rem;
+  border: 1px solid #fff;
+  border-radius: 6px;
+  padding: 1px 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+.download-data-btn:hover,
+.download-data-btn:focus {
+  background: var(--cinnamon);
+  color: var(--blue);
+}
 
 /* ---- Map area ---- */
 .map-wrapper {
